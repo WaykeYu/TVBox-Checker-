@@ -62,7 +62,6 @@ CandyMu:https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json
 多多在线:https://gh-proxy.com/raw.githubusercontent.com/leevi0709/one/main/jsm.json
 多多影音:https://gitlab.com/duomv/dzhipy/-/raw/main/index.json
 真心在线:https://cnb.cool/fish2018/zx/-/git/raw/master/FongMi.json
-影视仓单线:http://影视仓.com/
 饭太硬2:http://www.饭太硬.net/tv
 菜妮丝:https://tv.菜妮丝.top
 盒子迷2026:https://盒子迷.top/禁止贩卖
@@ -558,7 +557,6 @@ https://wds.ecsxs.com/213313.json
 https://cnb.cool/fish2018/pg/-/git/raw/master/jsm.json
 蜗牛影视(备用) - https://蜗牛.top/tv.json
 http://gg.gg/cccvvv
-https://upld.zone.id/uploads/q9iq9e5iq/tvboxlvse.json
 YANG-1989直播接口：https://tv.iill.top/m3u/Gather
 星微Vip线：https://7337.kstore.vip/xw/测试勿传
 嗨哥魔改：https://api.hgyx.vip/hgyx.json
@@ -576,11 +574,8 @@ DSJ接口https://dsj-1312694395.cos.ap-guangzhou.myqcloud.com/dsj10.1.txt
 YY轮播接口https://wget.la/
 https://gh-proxy.org/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json
 http://www.英格里希嗷呜.top
-https://700sjro44343.vicp.fun/eggp/0415/tv.php
 https://pan.quark.cn/s/1964a2f15e9e
 链接：https://pan.quark.cn/s/973def15554b
-https://700sjro44343.vicp.fun/eggp/0615/tv.php
-https://700sjro44343.vicp.fun/240731/one/
 安卓三代接口 https://9280.kstore.vip/aiwex.json
 https://9280.kstore.space/aiwex.json
 http://ysys.lic10.cn/ys/
@@ -625,7 +620,6 @@ https://gh.jasonzeng.dev/https://raw.githubusercontent.com/2124662895/yydhj/main
 https://woleigedouer:woleigedouer@catpaw.douer.me/index.js.md5
 http://www.wmsio.cn
 http://m.wmsio.cn/
-http://tvbox.home.kg/
 https://d.kstore.dev/download/6651/api.json
 [ ] 学习接口：http://mzrjk.top/智教
 [ ] 音乐接口：http://mzrjk.top/听歌
@@ -646,7 +640,6 @@ https://tvkj.top/DC/ysc/tvkj/svip.json
 小米: https://mitvbox.xyz/小米/DEMO.json
 http://mitvbox.xyz/%E5%B0%8F%E7%B1%B3/DEMO.json
 https://mitvbox.xyz/%E5%B0%8F%E7%B1%B3/DEMO.json
-运输车： https://tvkj.top/DC/ysc/tvkj/svip.jsonVIP
 http://tv.nxog.top/
 https://o.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=o
 https://vip.nxog.top
@@ -656,20 +649,15 @@ tv家庭线路1 - https://tv.nxog.top/
 https://framagit.org/lzk23559/TVRule/-/raw/main/XYQTVBox.json 香雅情线
 讴歌： https://tv.nxog.top?&v7m
 欧歌：http://xn-dkwOc.v.nxog.top
-http://www.su7.run/
-【AKTV】订阅链接：https://aktv.space/live.m3u
 欧歌线路 - http://o.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌
-http://aktv.space/live.m3u
 http://xn--218-mf3g9f.v.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌218
 http://xn--8lo-mf3g9f.v.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌8lo
-http://影视仓.com
 http://vip.nxog.top/
 3☞https://clun.top/jsm.json（点播+直播)
 6☞https://clun.top/box.json（点播+直播)
 7☞https://play.iptv365.org/天天开心/api.json（点播+直播)
 25☞https://play.iptv365.org/骚零/api.json（点播+直播)
 枫斗 http://枫斗.top/tv 激活码5678（没有提示不填）
-uuccc http://xn--5mqx81b535a.com
 雷蒙 https://fastgit.cc/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json
 my http://124.223.214.31:8/api.json
 金鹰 http://550.3vcn.work/wdjyys.json
@@ -818,7 +806,6 @@ https://xn--dkw0c.e.nxog.top/
 http://itv666.cc/aowu/config.webp
 虎斑 http://hb.小虎斑.site:25252/仅供测试
 饭太硬：http://www.饭太硬.com/tv
-http://www.饭太硬.art/tv/
 饭太硬①：http://饭太硬.com/tv
 http://www.饭太硬.com/tv/
 http://hb.小虎斑.site:25252/仅供测试/
@@ -826,25 +813,9 @@ http://www.xn--sss604efuw.com/tv
 http://js.134584.xyz/json/pp87.json
 https://gh-proxy.com/raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba1.txt
 备用2：https://6296.kstore.vip/facat.json
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/奈飞影视.py
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/娱乐大师.py
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/新视觉.py
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/星空影视.py
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/映播.py
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/游子视频.py
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/皮皮虾影视.py
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/策驰影院.py
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/荐片.py
-https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/首映网.py
 （10） http://api.btstu.cn/sjbz/?lx=suiji
 （11) https://pictures.catvod.eu.org/
-https://ghproxy.net/https://raw.githubusercontent.com/lllyin/assets/master/a.png Lllyin路线
 http://byyds.top/w.txt分享君接口
 http://js.134584.xyz/json/pp87.json白嫖
 https://www.lianyingtv.com/fast/fast
 [ ] 范明明：https://gh-proxy.net/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u
-雷蒙影视独家【P6】 - https://ghproxy.net/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/雷蒙影视.bmp
-雷蒙影视JS专线【P6】 - https://ghproxy.net/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/雷蒙影视JS.bmp
-雷蒙影视VOD专线【P6】 - https://ghproxy.net/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/雷蒙影视VOD.bmp
-雷蒙影视网盘专线【P6】 - https://ghproxy.net/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/雷蒙影视WP.bmp
-https://ghproxy.net/https://raw.githubusercontent.com/ywg228/dsjtv/main/live.txt
