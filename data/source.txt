@@ -7,7 +7,6 @@
 不好意思点播:https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba.json
 不好意思点播:https://hub.gitmirror.com/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba.json
 不好意思点播:https://gh-proxy.com/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba.json
-不好意思点播:https://ghfast.top/raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba1.txt
 不好意思点播:https://ghp.ci/https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json
 不好意思点播:https://ghp.ml1.one/https://raw.githubusercontent.com/bizhangjie/CatVodSpider/refs/heads/main/json/index18.json
 不好意思点播：https://github.moeyy.xyz/https://raw.githubusercontent.com/wwb521/live/main/video.json
@@ -127,7 +126,6 @@ https://agit.ai/ddx/TVBox/raw/branch/master/t4.js
 https://11405.kstore.space/xiaye/1080.json
 https://ghfast.top/https://raw.githubusercontent.com/hanhan8127/TVBox/main/hanXC.json
 https://gh.jasonzeng.dev/https://raw.githubusercontent.com/2124662895/yydhj/mainvhh/dfvdv.json
-https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json
 http://xhztv.top/dc/饭太硬/api.json
 http://fty.333232.xyz/tv
 哈基米: https://17264.kstore.space/哈基米.png
@@ -180,18 +178,14 @@ https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/meow.json
 https://kjsc0310.github.io/tvy/jk9.json
 http://home.jundie.top:81/TVBox/yosakoi.json
 https://liu673cn.github.io/box/m.json
-https://jihulab.com/owen2000wy/owentv/-/raw/main/HP20230319.txt
-https://jihulab.com/owen2000wy/owentv/-/raw/main/HP20230319.m3u
 http://epg.112114.xyz
 聚玩盒子：http://xhztv.top/xhz/
 宝盒视界：https://ghproxy.net/https://raw.githubusercontent.com/guot55/yg/main/box%E5%8E%9F.json
 PG接口：https://gh.con.sh/https://raw.githubusercontent.com/ouhaibo1980/tvbox/master/pg/jsm.json
 教育专线1: http://box.nihaohezi.com/app/hzjy.json
-教育专线2: https://jihulab.com/bhjk1/vip/-/raw/main/vip.json
 多咪接口: https://d.kstore.dev/download/4071/api/api.json
 春盈接口: https://cdn09022024.gitlink.org.cn/api/v1/repos/hailin/aishangtv5/raw/tvbox%2Faishang.json?ref=master&access_token=23b93fc08ea0b7793ba24a7e0cb0041b64929cee
 鸟叔接口：https://raw.githubusercontent.com/laozi4vip/JellyZYC/main/niaoshu/tongyong.json
-优质接口：https://jihulab.com/yueer/yueera/-/raw/main/11.17/yueer.json
 龙伊线路：https://龙伊.top
 夏夏接口：https://11405.kstore.space/xiaye/qk4k.json
 花花公子：https://d.kstore.dev/download/12020/t4.json
@@ -199,8 +193,6 @@ PG接口：https://gh.con.sh/https://raw.githubusercontent.com/ouhaibo1980/tvbox
 小哥哥：http://47.96.82.41:5188
 摸鱼UZ影视：http://xn--ihqu10cn4c.xn--v4q818bf34b.com/UZ/DEMO.json
 https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
-https://jihulab.com/z-blog/xh2/raw/main/t.json
-https://jihulab.com/z-blog/vip/raw/main/xpg/t.json
 http://dxawi.github.io/0/0.json
 https://raw.githubusercontent.com/lege0001/TVbox/main/TV/dj.json
 ONE单线：https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json
@@ -210,7 +202,6 @@ https://gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/refs/heads
 盒多仓接口：https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json
 https://xmbjm.github.io/ck.json
 https://raw.githubusercontent.com/xmbjm/xmbjm.github.io/main/ck.json
-恒星新仓库https://jihulab.com/546199810/hx/-/raw/main/hxzck.txt
 https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json
 影视仓Box：https://jihulab.com/mengzhu2/ysc/-/raw/main/YSC.json
 https://gh-proxy.com/raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/drpys/jsm.json
@@ -220,13 +211,10 @@ https://gh-proxy.com/raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/drpys/j
 （14）github： https://gh-proxy.com 选择一个速度快使用
 （16） 潇洒： https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json
 49.南风接口：https://ghfast.top/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json
-56，凯弟多仓接口：https://jihulab.com/jyqhkd1/jk/-/raw/main/8.json
-59. 坤哥影视接口：https://jihulab.com/kgsp/tv/raw/box/666.json
 60. 多多应用多仓接口：https://gitlab.com/dokiss/tvbox/-/raw/main/%E5%9C%A5%E5%BF%88.json
 http://west.shaonv.me/tvbox/live.txt
 http://api.lmxsd.cn/2485.txt
 https://raw.githubusercontent.com/nianxinmj/nxpz/refs/heads/main/lib/live.txt
-https://ghfast.top/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
 https://live.hacks.tools/tv/iptv4.txt
 http://wuguangle.serv00.net/zjdhk.json
 https://gh.jasonzeng.dev/https://raw.githubusercontent.com/2124662895/yydhj/mainvhh/Xboxb.json
@@ -257,7 +245,6 @@ wlcmc1972_t1 - https://ghfast.top/https://raw.githubusercontent.com/wlcmc1972/tv
 wlcmc1972_t2(备用) - https://ghfast.top/https://raw.githubusercontent.com/wlcmc1972/tvbox/main/t2.json
 多多线路 - https://jihulab.com/z-blog/vip/-/raw/main/dd/t.json
 tuji-2015 - https://ghfast.top/https://raw.githubusercontent.com/tuji-2015/miao/main/TVBox/tvbox.json
-swhtv-cx - https://ghfast.top/https://raw.githubusercontent.com/swhtv/111/main/cx
 swhtv-综合影视 - https://ghfast.top/https://raw.githubusercontent.com/swhtv/111/main/240301综合影视.json
 swhtv-pro - https://ghfast.top/https://raw.githubusercontent.com/swhtv/111/main/pro.json
 swhtv-jl2 - https://ghfast.top/https://raw.githubusercontent.com/swhtv/111/main/jl2.json
@@ -286,7 +273,6 @@ ys-0910_ys - https://ghfast.top/https://raw.githubusercontent.com/ys-0910/yanshe
 YF-pan_test - https://ghfast.top/https://raw.githubusercontent.com/YF-pan/tvbox/main/test_tvbox.json
 letian1650_m - https://ghfast.top/https://raw.githubusercontent.com/letian1650/mybox/main/m.json
 ZZVIP_jsm - https://ghfast.top/https://raw.githubusercontent.com/ZZVIP/pg/main/jsm.json
-花生疾风(备用) - https://ghfast.top/https://github.com/chuzjie/wuihui/raw/main/wuhui/无悔2.json
 teruhui_api - https://ghfast.top/https://raw.githubusercontent.com/teruhui/Tvbox/main/TVBoxOSC/tvbox/api.json
 wzxxcz_api - https://ghfast.top/https://raw.githubusercontent.com/wzxxcz/tvboxtv/main/api.json
 gtcsky_ab - https://github.moeyy.xyz/https://raw.githubusercontent.com/gtcsky/spider/github/ab.json
@@ -693,13 +679,8 @@ https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/ma
 https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/可达影视.py
 https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/酷云.py
 https://slink.ltd/https://raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/黑料.py
-http://navo.top/E3eInu
-OK猫开发：http://navo.top/Uba2ii
-宝盒APP接口：http://navo.top/qMjeUr
 大千世界：https://cccimg.com/down.php/2f0c72ba2e597bdb03bf22a3e8fde58e.json
 https://www.lige.fit/tvbox
-https://jihulab.com/dimaston1/4k/-/raw/main/tongyong.json
-https://jihulab.com/clear1/yingmi/-/raw/main/xh.txt
 🔴 PG备用：https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json
 🟡 TV家庭：https://tv.nxog.top/m/111.php?ou=公众号欧歌 app&mz=index&jar=index&123&b=tv
 🟢 二哈接口：https://ghfast.top/https://raw.githubusercontent.com/2hacc/TVBox/main/tvbox.json
@@ -779,7 +760,6 @@ http://tvbox.王二小放牛娃.top # 王小二放牛娃接口
 一哥 http://ficfac.com/ijia/app.json
 稳定4K http://v-dragon.com.hk/4k/
 https://xn--2qg-mf3g9f.v.nxog.top/m/111.php
-佰欣园 https://ghproxy.com/https://raw.githubusercontent.com/chengxueli818913/maoTV/main/44.txt
 http://ficfac.com/tv/box.json
 http://bp.tvbox.cam/
 http://tv.999888987.xyz
@@ -806,7 +786,6 @@ http://www.xn--sss604efuw.com/tv
 http://js.134584.xyz/json/pp87.json
 https://gh-proxy.com/raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba1.txt
 备用2：https://6296.kstore.vip/facat.json
-（11) https://pictures.catvod.eu.org/
 http://js.134584.xyz/json/pp87.json白嫖
 https://www.lianyingtv.com/fast/fast
 [ ] 范明明：https://gh-proxy.net/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u
