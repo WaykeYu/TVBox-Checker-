@@ -131,7 +131,6 @@ http://fty.333232.xyz/tv
 哈基米: https://17264.kstore.space/哈基米.png
 动漫城接口: https://www.yingm.cc/dm/dm.json
 南风接口: https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json
-dxawi: https://dxawi.github.io/0/0.json
 香雅情: https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json
 宝盒VIP: https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json
 分享: https://raw.githubusercontent.com/maoystv/6/main/000.json
@@ -159,7 +158,6 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jsm.jso
 荷城茶秀：https://jihulab.com/z-blog/xh2/-/raw/main/t.json
 小鱼干接口：http://xhztv.top/dc/%E5%B0%8F%E9%B1%BC%E5%B9%B2/api.json
 https://gh.jasonzeng.dev/https://raw.githubusercontent.com/2124662895/yydhj/mainvhh/xfnn.json
-影用仓库 多仓：http://tv.weidonglong.com/ysc5.json
 茄子库接口 单仓：https://700sjro44343.vicp.fun/eggp/qzku/tv.json
 https://hub.gitmirror.com/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/xwck.json
 推荐单仓链接：http://z.qiqiv.cn/123
@@ -193,7 +191,6 @@ PG接口：https://gh.con.sh/https://raw.githubusercontent.com/ouhaibo1980/tvbox
 小哥哥：http://47.96.82.41:5188
 摸鱼UZ影视：http://xn--ihqu10cn4c.xn--v4q818bf34b.com/UZ/DEMO.json
 https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
-http://dxawi.github.io/0/0.json
 https://raw.githubusercontent.com/lege0001/TVbox/main/TV/dj.json
 ONE单线：https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json
 https://play.iptv365.org/tvbox.txt
@@ -609,7 +606,6 @@ https://d.kstore.dev/download/6651/api.json
 [ ] 学习接口：http://mzrjk.top/智教
 [ ] 音乐接口：http://mzrjk.top/听歌
 https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt
-NewBox专属https://14286.kstore.space/zb/yings/zy/Newbox_webview.txt
 http://cccccccoccccccc.ccccocccc.cc/uploads/%E7%AB%A5%E5%BF%83%E6%96%B0%E5%BD%B1%E8%A7%86.txt
 南博兔① - http://woniu.ccccocccc.cc/nbt.txt
 备用：http://mitvbox.xyz/小米/DEMO.json
@@ -767,7 +763,6 @@ YH源： https://yydsys.top/duo
 https://xn--dkz-mf3g9f.u.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌dkz
 https://xn--d4u-mf3g9f.y.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌d4u
 ™欧歌线路：https://欧歌.v.nxog.top/
-（8） https://api.btstu.cn/sjbz/?lx=dongman
 欧哥：https://xn--tkh-mf3g9f.v.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌tkh
 讴歌：https://xn--tkh-mf3g9f.v.nxog.top/m/111.php?ou=公众号欧歌
 爱尚多仓：https://wds.ecsxs.com/231978.json
@@ -785,10 +780,8 @@ http://hb.小虎斑.site:25252/仅供测试/
 http://www.xn--sss604efuw.com/tv
 http://js.134584.xyz/json/pp87.json
 https://gh-proxy.com/raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba1.txt
-备用2：https://6296.kstore.vip/facat.json
 http://js.134584.xyz/json/pp87.json白嫖
 https://www.lianyingtv.com/fast/fast
-[ ] 范明明：https://gh-proxy.net/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u
 码点小干货多仓https://bitbucket.org/apei583/ysc/raw/main/yingshicangduocang.json
 分流线路：https://0.wudaozhe.net/tvbox/饭太硬.json
 全球线路：https://1.wudaozhe.net/tvbox/饭太硬.json
